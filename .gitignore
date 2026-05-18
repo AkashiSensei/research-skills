@@ -1,0 +1,9 @@
+.DS_Store
+._*
+
+# Local editor and cache noise
+.idea/
+.vscode/
+*.swp
+*.swo
+
